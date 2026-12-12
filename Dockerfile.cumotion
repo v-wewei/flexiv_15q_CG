@@ -1,0 +1,8 @@
+FROM ubuntu:24.04
+RUN apt-get update && apt-get install -y --no-install-recommends python3-venv ca-certificates libstdc++6 \
+    && rm -rf /var/lib/apt/lists/* \
+    && python3 -m venv /opt/cumotion
+COPY cumotion-2.0.0-cp312-cp312-linux_x86_64.whl /tmp/
+RUN /opt/cumotion/bin/pip install --no-cache-dir /tmp/cumotion-2.0.0-cp312-cp312-linux_x86_64.whl \
+    && rm /tmp/cumotion-2.0.0-cp312-cp312-linux_x86_64.whl
+ENTRYPOINT ["/opt/cumotion/bin/python", "-u", "/planner/cumotion_worker.py"]

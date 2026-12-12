@@ -1,0 +1,11 @@
+# Newton revision used by kywind/cloth_sim at d7bf60f.
+newton[sim] @ git+https://github.com/kywind/newton.git@fb3e59cae55c38f9a38ba0689aba9f716819a0ea
+mujoco==3.5.0
+mujoco-warp==3.5.0
+warp-lang==1.11.0
+numpy==2.2.6
+imgui-bundle==1.92.5
+pyglet>=2.1.6,<3
+pillow
+trimesh
+scipy

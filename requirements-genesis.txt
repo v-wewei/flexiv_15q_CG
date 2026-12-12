@@ -1,0 +1,8 @@
+# Python 3.13 on Linux x86-64 with an NVIDIA GPU.
+torch>=2.8
+genesis-world==1.5.0
+pyuipc==0.0.30
+polyscope
+numpy>=1.26.4
+scipy>=1.14
+trimesh>=5.0.0

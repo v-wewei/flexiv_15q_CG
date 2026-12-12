@@ -1,0 +1,35 @@
+<mujoco model="dual_flexiv_towel">
+  <include file="dual_flexiv_handq15.xml" />
+  <option timestep="0.002" gravity="0 0 -9.81" integrator="discrete" solver="CG"
+          jacobian="sparse" iterations="40" tolerance="1e-8" cone="pyramidal" />
+  <size memory="128M" />
+  <visual>
+    <global azimuth="135" elevation="-28" />
+    <headlight ambient="0.5 0.5 0.5" />
+  </visual>
+  <worldbody>
+    <light pos="1 -0.8 2.5" dir="0 0 -1" directional="true" />
+    <geom name="floor" type="plane" size="3 3 0.1" rgba="0.23 0.26 0.30 1" />
+    <geom name="tabletop" type="box" pos="0.85 0 0.695" size="0.5 0.5 0.025"
+          rgba="0.53 0.38 0.26 1" friction="0.6 0.005 0.0001" />
+    <geom name="table_leg_near_left" type="box" pos="0.40 0.45 0.335" size="0.035 0.035 0.335" rgba="0.28 0.25 0.22 1" />
+    <geom name="table_leg_near_right" type="box" pos="0.40 -0.45 0.335" size="0.035 0.035 0.335" rgba="0.28 0.25 0.22 1" />
+    <geom name="table_leg_far_left" type="box" pos="1.30 0.45 0.335" size="0.035 0.035 0.335" rgba="0.28 0.25 0.22 1" />
+    <geom name="table_leg_far_right" type="box" pos="1.30 -0.45 0.335" size="0.035 0.035 0.335" rgba="0.28 0.25 0.22 1" />
+    <include file="towel_cloth.xml" />
+  </worldbody>
+  <keyframe>
+    <!-- Arm and hand joints, left then right. The towel starts at its rest coordinates. -->
+    <key name="towel_ready"
+         qpos="0.662348414097 1.72254186884 0.382059970934 1.60356302331 0.245696054034 1.11559037445 -0.781053513853
+               0 0.2506991328 0.0334265328 0.0334265328 0 0.2626371216 0.109352448 0.109352448 0 0.29 0.31 0.31 0 0.29 0.31 0.31 0 0.2494 0.2666 0.2666
+               -0.425066983996 -1.80343054376 2.96515920978 1.85250805446 -1.14136243867 1.16783846051 1.51714034235
+               0 0.2506991328 0.0334265328 0.0334265328 0 0.2626371216 0.109352448 0.109352448 0 0.29 0.31 0.31 0 0.29 0.31 0.31 0 0.2494 0.2666 0.2666" />
+    <!-- Reference for solving the moving grasp approach. -->
+    <key name="towel_pregrasp"
+         qpos="0.3038642105 1.433803304 1.483476434 1.525324241 0.6913202921 2.979343443 -1.508951514
+               -0.055710888 0.49741905 0.06963861 0.06963861 0.0039793524 0.54716067 0.2278176 0.2278176 0 0.75 0.8 0.8 0 0.75 0.8 0.8 0 0.75 0.8 0.8
+               -0.2830569724 -1.597446051 2.025196667 2.003316062 -0.7107240199 3.071335774 0.9116887245
+               0.17409681 0.54716067 0.06963861 0.06963861 0.0009948381 0.54716067 0.2278176 0.2278176 0 0.75 0.8 0.8 0 0.75 0.8 0.8 0 0.48 0.5 0.5" />
+  </keyframe>
+</mujoco>

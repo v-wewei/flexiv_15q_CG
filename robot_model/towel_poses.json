@@ -1,0 +1,272 @@
+{
+  "left_joint1": {
+    "ready": 0.662348414097,
+    "pregrasp": 0.3038642105,
+    "pinch": 0.3038642105
+  },
+  "left_joint2": {
+    "ready": 1.72254186884,
+    "pregrasp": 1.433803304,
+    "pinch": 1.433803304
+  },
+  "left_joint3": {
+    "ready": 0.382059970934,
+    "pregrasp": 1.483476434,
+    "pinch": 1.483476434
+  },
+  "left_joint4": {
+    "ready": 1.60356302331,
+    "pregrasp": 1.525324241,
+    "pinch": 1.525324241
+  },
+  "left_joint5": {
+    "ready": 0.245696054034,
+    "pregrasp": 0.6913202921,
+    "pinch": 0.6913202921
+  },
+  "left_joint6": {
+    "ready": 1.11559037445,
+    "pregrasp": 2.979343443,
+    "pinch": 2.979343443
+  },
+  "left_joint7": {
+    "ready": -0.781053513853,
+    "pregrasp": -1.508951514,
+    "pinch": -1.508951514
+  },
+  "left_thumb_joint_1": {
+    "ready": 0.0,
+    "pregrasp": -0.055710888,
+    "pinch": -0.09285148
+  },
+  "left_thumb_joint_2": {
+    "ready": 0.2506991328,
+    "pregrasp": 0.49741905,
+    "pinch": 0.82903175
+  },
+  "left_thumb_joint_3": {
+    "ready": 0.0334265328,
+    "pregrasp": 0.06963861,
+    "pinch": 0.11606435
+  },
+  "left_thumb_joint_4": {
+    "ready": 0.0334265328,
+    "pregrasp": 0.06963861,
+    "pinch": 0.11606435
+  },
+  "left_index_joint_1": {
+    "ready": 0.0,
+    "pregrasp": 0.0039793524,
+    "pinch": 0.006632254
+  },
+  "left_index_joint_2": {
+    "ready": 0.2626371216,
+    "pregrasp": 0.54716067,
+    "pinch": 0.91193445
+  },
+  "left_index_joint_3": {
+    "ready": 0.109352448,
+    "pregrasp": 0.2278176,
+    "pinch": 0.379696
+  },
+  "left_index_joint_4": {
+    "ready": 0.109352448,
+    "pregrasp": 0.2278176,
+    "pinch": 0.379696
+  },
+  "left_middle_joint_1": {
+    "ready": 0.0,
+    "pregrasp": 0.0,
+    "pinch": 0.0
+  },
+  "left_middle_joint_2": {
+    "ready": 0.29,
+    "pregrasp": 0.75,
+    "pinch": 0.75
+  },
+  "left_middle_joint_3": {
+    "ready": 0.31,
+    "pregrasp": 0.8,
+    "pinch": 0.8
+  },
+  "left_middle_joint_4": {
+    "ready": 0.31,
+    "pregrasp": 0.8,
+    "pinch": 0.8
+  },
+  "left_ring_joint_1": {
+    "ready": 0.0,
+    "pregrasp": 0.0,
+    "pinch": 0.0
+  },
+  "left_ring_joint_2": {
+    "ready": 0.29,
+    "pregrasp": 0.75,
+    "pinch": 0.75
+  },
+  "left_ring_joint_3": {
+    "ready": 0.31,
+    "pregrasp": 0.8,
+    "pinch": 0.8
+  },
+  "left_ring_joint_4": {
+    "ready": 0.31,
+    "pregrasp": 0.8,
+    "pinch": 0.8
+  },
+  "left_little_joint_1": {
+    "ready": 0.0,
+    "pregrasp": 0.0,
+    "pinch": 0.0
+  },
+  "left_little_joint_2": {
+    "ready": 0.2494,
+    "pregrasp": 0.75,
+    "pinch": 0.75
+  },
+  "left_little_joint_3": {
+    "ready": 0.2666,
+    "pregrasp": 0.8,
+    "pinch": 0.8
+  },
+  "left_little_joint_4": {
+    "ready": 0.2666,
+    "pregrasp": 0.8,
+    "pinch": 0.8
+  },
+  "right_joint1": {
+    "ready": -0.425066983996,
+    "pregrasp": -0.2830569724,
+    "pinch": -0.2830569724
+  },
+  "right_joint2": {
+    "ready": -1.80343054376,
+    "pregrasp": -1.597446051,
+    "pinch": -1.597446051
+  },
+  "right_joint3": {
+    "ready": 2.96515920978,
+    "pregrasp": 2.025196667,
+    "pinch": 2.025196667
+  },
+  "right_joint4": {
+    "ready": 1.85250805446,
+    "pregrasp": 2.003316062,
+    "pinch": 2.003316062
+  },
+  "right_joint5": {
+    "ready": -1.14136243867,
+    "pregrasp": -0.7107240199,
+    "pinch": -0.7107240199
+  },
+  "right_joint6": {
+    "ready": 1.16783846051,
+    "pregrasp": 3.071335774,
+    "pinch": 3.071335774
+  },
+  "right_joint7": {
+    "ready": 1.51714034235,
+    "pregrasp": 0.9116887245,
+    "pinch": 0.9116887245
+  },
+  "right_thumb_joint_1": {
+    "ready": 0.0,
+    "pregrasp": 0.17409681,
+    "pinch": 0.2748897
+  },
+  "right_thumb_joint_2": {
+    "ready": 0.2506991328,
+    "pregrasp": 0.54716067,
+    "pinch": 0.8639379
+  },
+  "right_thumb_joint_3": {
+    "ready": 0.0334265328,
+    "pregrasp": 0.06963861,
+    "pinch": 0.1099557
+  },
+  "right_thumb_joint_4": {
+    "ready": 0.0334265328,
+    "pregrasp": 0.06963861,
+    "pinch": 0.1099557
+  },
+  "right_index_joint_1": {
+    "ready": 0.0,
+    "pregrasp": 0.0009948381,
+    "pinch": 0.001570797
+  },
+  "right_index_joint_2": {
+    "ready": 0.2626371216,
+    "pregrasp": 0.54716067,
+    "pinch": 0.8639379
+  },
+  "right_index_joint_3": {
+    "ready": 0.109352448,
+    "pregrasp": 0.2278176,
+    "pinch": 0.359712
+  },
+  "right_index_joint_4": {
+    "ready": 0.109352448,
+    "pregrasp": 0.2278176,
+    "pinch": 0.359712
+  },
+  "right_middle_joint_1": {
+    "ready": 0.0,
+    "pregrasp": 0.0,
+    "pinch": 0.0
+  },
+  "right_middle_joint_2": {
+    "ready": 0.29,
+    "pregrasp": 0.75,
+    "pinch": 0.75
+  },
+  "right_middle_joint_3": {
+    "ready": 0.31,
+    "pregrasp": 0.8,
+    "pinch": 0.8
+  },
+  "right_middle_joint_4": {
+    "ready": 0.31,
+    "pregrasp": 0.8,
+    "pinch": 0.8
+  },
+  "right_ring_joint_1": {
+    "ready": 0.0,
+    "pregrasp": 0.0,
+    "pinch": 0.0
+  },
+  "right_ring_joint_2": {
+    "ready": 0.29,
+    "pregrasp": 0.75,
+    "pinch": 0.75
+  },
+  "right_ring_joint_3": {
+    "ready": 0.31,
+    "pregrasp": 0.8,
+    "pinch": 0.8
+  },
+  "right_ring_joint_4": {
+    "ready": 0.31,
+    "pregrasp": 0.8,
+    "pinch": 0.8
+  },
+  "right_little_joint_1": {
+    "ready": 0.0,
+    "pregrasp": 0.0,
+    "pinch": 0.0
+  },
+  "right_little_joint_2": {
+    "ready": 0.2494,
+    "pregrasp": 0.48,
+    "pinch": 0.48
+  },
+  "right_little_joint_3": {
+    "ready": 0.2666,
+    "pregrasp": 0.5,
+    "pinch": 0.5
+  },
+  "right_little_joint_4": {
+    "ready": 0.2666,
+    "pregrasp": 0.5,
+    "pinch": 0.5
+  }
+}
